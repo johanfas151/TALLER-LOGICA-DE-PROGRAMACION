@@ -1,6 +1,4 @@
-from pathlib import Path
-
-content = r'''# TALLER DE LÓGICA DE PROGRAMACIÓN
+# TALLER DE LÓGICA DE PROGRAMACIÓN
 
 **Aprendiz:** Johan Enrique González Calderón  
 **Ficha:** 3601847  
@@ -10,7 +8,7 @@ content = r'''# TALLER DE LÓGICA DE PROGRAMACIÓN
 
 ## Descripción
 
-Este repositorio contiene el desarrollo de los talleres de Lógica de Programación, realizados durante el proceso de formación en el SENA. Se incluyen ejercicios de nivel básico, medio y avanzado, elaborados en PSeInt, junto con sus respectivos diagramas de flujo.
+Este repositorio contiene el desarrollo de los talleres de Lógica de Programación, realizados durante el proceso de formación en el SENA. Se incluyen ejercicios de nivel básico, medio y avanzado, elaborados en PSeInt, junto con sus respectivos diagramas de flujo y documentos de desarrollo.
 
 ## Contenido del repositorio
 
@@ -157,8 +155,3 @@ Este taller está enfocado en la metodología de pruebas de escritorio en lógic
 ## Conclusión
 
 El desarrollo de estos talleres permitió fortalecer los conocimientos sobre lógica de programación, estructuras secuenciales, condicionales, ciclos, vectores y matrices, aplicando estos conceptos mediante algoritmos y diagramas de flujo. Además, se reforzó la comprensión de los tipos de datos y la importancia de verificar el funcionamiento de los algoritmos mediante pruebas de escritorio.
-'''
-
-path = Path("/mnt/data/README_TALLER_LOGICA_PROGRAMACION.md")
-path.write_text(content, encoding="utf-8")
-print(f"Archivo creado: {path}")
