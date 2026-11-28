@@ -14,7 +14,7 @@ Este repositorio contiene el desarrollo de los talleres de Lógica de Programaci
 
 - [Taller 1 - Lógica de Programación](#taller-1)
 - [Taller 2 - Lógica de Programación](#taller-2)
-- [Taller 3 - Lógica de Programación](#taller-3)
+- [Taller 3 Manejo de Arrays en Lógica de Programación](#taller-3)
 
 ---
 
