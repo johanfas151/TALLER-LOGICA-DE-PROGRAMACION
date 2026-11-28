@@ -1,5 +1,6 @@
+from pathlib import Path
 
-# TALLER DE LÓGICA DE PROGRAMACIÓN
+content = r'''# TALLER DE LÓGICA DE PROGRAMACIÓN
 
 **Aprendiz:** Johan Enrique González Calderón  
 **Ficha:** 3601847  
@@ -16,6 +17,8 @@ Este repositorio contiene el desarrollo de los talleres de Lógica de Programaci
 - [Taller 1 - Lógica de Programación](#taller-1)
 - [Taller 2 - Lógica de Programación](#taller-2)
 - [Taller 3 - Manejo de Arrays en Lógica de Programación](#taller-3)
+- [Taller 4 - Tipos de Datos en Lógica de Programación](#taller-4)
+- [Taller 5 - Pruebas de Escritorio](#taller-5)
 
 ---
 
@@ -106,8 +109,6 @@ Este taller contiene 15 ejercicios enfocados en el manejo de vectores y matrices
 
 ---
 
----
-
 ## Taller 4
 
 Este taller está enfocado en el reconocimiento y manejo de los tipos de datos en lógica de programación. Se desarrollan 10 ejercicios donde se aplican variables de tipo Entero, Real, Carácter, Lógico y Cadena, junto con sus respectivas justificaciones, pseudocódigos y pruebas de escritorio.
@@ -131,7 +132,33 @@ Este taller está enfocado en el reconocimiento y manejo de los tipos de datos e
 
 ---
 
+## Taller 5
+
+Este taller está enfocado en la metodología de pruebas de escritorio en lógica de programación. Se desarrollan cinco ejercicios mediante la simulación paso a paso de algoritmos, registrando los valores de las variables en memoria y los resultados mostrados en pantalla.
+
+### Temas trabajados
+
+- Concepto e importancia de las pruebas de escritorio.
+- Seguimiento de variables en memoria.
+- Registro de resultados en pantalla.
+- Evaluación de condiciones.
+- Seguimiento de ciclos y estructuras repetitivas.
+- Pruebas con vectores.
+- Verificación de algoritmos.
+
+### Entregable
+
+| Documento | Archivo |
+|---|---|
+| Taller 5 - Pruebas de Escritorio | [abrir](./Taller%205%20Pruebas%20de%20Escritorio/Taller_5_Pruebas_de_Escritorio.docx) |
+
+---
 
 ## Conclusión
 
-El desarrollo de estos talleres permitió fortalecer los conocimientos sobre lógica de programación, estructuras secuenciales, condicionales, ciclos, vectores y matrices, aplicando estos conceptos mediante algoritmos y diagramas de flujo.
+El desarrollo de estos talleres permitió fortalecer los conocimientos sobre lógica de programación, estructuras secuenciales, condicionales, ciclos, vectores y matrices, aplicando estos conceptos mediante algoritmos y diagramas de flujo. Además, se reforzó la comprensión de los tipos de datos y la importancia de verificar el funcionamiento de los algoritmos mediante pruebas de escritorio.
+'''
+
+path = Path("/mnt/data/README_TALLER_LOGICA_PROGRAMACION.md")
+path.write_text(content, encoding="utf-8")
+print(f"Archivo creado: {path}")
