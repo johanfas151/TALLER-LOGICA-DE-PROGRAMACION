@@ -124,9 +124,11 @@ Este taller está enfocado en el reconocimiento y manejo de los tipos de datos e
 
 ### Entregable
 
+### Entregable
+
 | Documento | Archivo |
 |---|---|
-| Taller 4 - Tipos de Datos en Lógica de Programación | [abrir](./Taller%204%20Tipos%20de%20Datos%20en%20L%C3%B3gica%20de%20Programaci%C3%B3n/Taller_4_Tipos_de_Datos.pdf) |
+| Taller 4 - Tipos de Datos en Lógica de Programación | [abrir](./Taller%204%20Tipos%20de%20Datos%20en%20L%C3%B3gica%20de%20Programaci%C3%B3n/TALLER%204%20tipos%20de%20datos.pdf) |
 
 
 ---
