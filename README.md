@@ -96,7 +96,7 @@ Este taller contiene 15 ejercicios enfocados en el manejo de vectores y matrices
 | 11 | Llenar y mostrar matriz | [abrir](./Taller%203%20Manejo%20de%20Arrays%20en%20L%C3%B3gica%20de%20Programaci%C3%B3n/03_NIVEL_AVANZADO/11_Llenar_y_mostrar_matriz.psc) | [abrir](./Taller%203%20Manejo%20de%20Arrays%20en%20L%C3%B3gica%20de%20Programaci%C3%B3n/04_DIGRAMAS/03_NIVEL_AVANZADO/11_Llenar_y_mostrar_matriz.PNG) |
 | 12 | Suma de filas y columnas | [abrir](./Taller%203%20Manejo%20de%20Arrays%20en%20L%C3%B3gica%20de%20Programaci%C3%B3n/03_NIVEL_AVANZADO/12_Suma_filas_y_columnas.psc) | [abrir](./Taller%203%20Manejo%20de%20Arrays%20en%20L%C3%B3gica%20de%20Programaci%C3%B3n/04_DIGRAMAS/03_NIVEL_AVANZADO/12_Suma_filas_y_columnas.PNG) |
 | 13 | Buscar valor en matriz | [abrir](./Taller%203%20Manejo%20de%20Arrays%20en%20L%C3%B3gica%20de%20Programaci%C3%B3n/03_NIVEL_AVANZADO/13_Buscar_valor_en_matriz.psc) | [abrir](./Taller%203%20Manejo%20de%20Arrays%20en%20L%C3%B3gica%20de%20Programaci%C3%B3n/04_DIGRAMAS/03_NIVEL_AVANZADO/13_Buscar_valor_en_matriz.PNG) |
-abrir| 15 | Contar primos en matriz | [abrir](./Taller%203%20Manejo%20de%20Arrays%20en%20L%C3%B3gica%20de%20Programaci%C3%B3n/03_NIVEL_AVANZADO/15_Contar_primos_en_matriz.psc) | [abrir](./Taller%203%20Manejo%20de%20Arrays%20en%20L%C3%B3gica%20de%20Programaci%C3%B3n/04_DIGRAMAS/03_NIVEL_AVANZADO/15_Contar_primos_en_matriz.PNG) |
+| 15 | Contar primos en matriz | [abrir](./Taller%203%20Manejo%20de%20Arrays%20en%20L%C3%B3gica%20de%20Programaci%C3%B3n/03_NIVEL_AVANZADO/15_Contar_primos_en_matriz.psc) | [abrir](./Taller%203%20Manejo%20de%20Arrays%20en%20L%C3%B3gica%20de%20Programaci%C3%B3n/04_DIGRAMAS/03_NIVEL_AVANZADO/15_Contar_primos_en_matriz.PNG) |
 
 ### Entregable
 
