@@ -1,4 +1,5 @@
 
+#
 # Taller de Lógica de Programación
 
 **Estudiante:** Johan Enrique Gonzalez Calderon  
@@ -9,86 +10,69 @@
 
 ## Descripción
 
-Este repositorio contiene el desarrollo de los talleres de Lógica de Programación realizados durante el proceso de formación. Incluye ejercicios prácticos, algoritmos y pseudocódigos desarrollados en PSeInt, junto con sus respectivos diagramas de flujo.
+Este repositorio contiene el desarrollo de tres talleres de Lógica de Programación. Cada taller incluye sus respectivos documentos, ejercicios en PSeInt y diagramas de flujo, organizados por niveles de dificultad.
 
-Los ejercicios están organizados por talleres y clasificados en tres niveles de dificultad: básico, medio y avanzado. Su propósito es fortalecer el pensamiento lógico y desarrollar habilidades para la solución de problemas mediante la programación.
+# Contenido
 
-## Contenido del repositorio
+## Taller 1 – Lógica de Programación
 
-### Taller 1 – Lógica de Programación
+[📄 Abrir documento del Taller 1](<Taller 1 Lógica de Programación/Taller 1 Lógica de Programación.pdf>)
 
-Documento PDF correspondiente al primer taller de formación.
+## Taller 2 – Lógica de Programación
 
-1. [Taller 1 – Documento PDF](Taller%201%20L%C3%B3gica%20de%20Programaci%C3%B3n/)
+### Nivel Básico
 
-### Taller 2 – Ejercicios de Lógica de Programación
+1. [Cálculo de promedio](<Taller 2 Lógica de Programación/01_NIVEL_BASICO/01_Calculo_Promedio.psc>) | [Diagrama](<Taller 2 Lógica de Programación/04_DIGRAMAS/01_NIVEL_BASICO/01_Calculo_Promedio.PNG>)
+2. [Área de un rectángulo](<Taller 2 Lógica de Programación/01_NIVEL_BASICO/02_Area_Rectangulo.psc>) | [Diagrama](<Taller 2 Lógica de Programación/04_DIGRAMAS/01_NIVEL_BASICO/02_Area_Rectangulo.PNG>)
+3. [Positivo, negativo o cero](<Taller 2 Lógica de Programación/01_NIVEL_BASICO/03_Positivo_Negativo_Cero.psc>) | [Diagrama](<Taller 2 Lógica de Programación/04_DIGRAMAS/01_NIVEL_BASICO/03_Positivo_Negativo_Cero.svg>)
+4. [Calculadora básica](<Taller 2 Lógica de Programación/01_NIVEL_BASICO/04_Calculadora_Basica.psc>) | [Diagrama](<Taller 2 Lógica de Programación/04_DIGRAMAS/01_NIVEL_BASICO/04_Calculadora_Basica.svg>)
+5. [Conversión de temperatura](<Taller 2 Lógica de Programación/01_NIVEL_BASICO/05_Conversion_Temperatura.psc>) | [Diagrama](<Taller 2 Lógica de Programación/04_DIGRAMAS/01_NIVEL_BASICO/05_Conversion_Temperatura.svg>)
 
-Contiene 15 ejercicios desarrollados en PSeInt, acompañados de sus diagramas de flujo.
+### Nivel Medio
 
-**Nivel Básico**
+6. [Suma de números pares](<Taller 2 Lógica de Programación/02_NIVEL_MEDIO/06_Suma_Numeros_Pares.psc>) | [Diagrama](<Taller 2 Lógica de Programación/04_DIGRAMAS/02_NIVEL_MEDIO/06_Suma_de _Números_Pares.PNG>)
+7. [Factorial de un número](<Taller 2 Lógica de Programación/02_NIVEL_MEDIO/07_Factorial_Numero.psc>) | [Diagrama](<Taller 2 Lógica de Programación/04_DIGRAMAS/02_NIVEL_MEDIO/07_Factorial_de_un_Número.PNG>)
+8. [Contar vocales](<Taller 2 Lógica de Programación/02_NIVEL_MEDIO/08_Contar_Vocales.psc>) | [Diagrama](<Taller 2 Lógica de Programación/04_DIGRAMAS/02_NIVEL_MEDIO/08_Contar_Vocales_en_una_Cadena.PNG>)
+9. [Serie de Fibonacci](<Taller 2 Lógica de Programación/02_NIVEL_MEDIO/09_Serie_Fibonacci.psc>) | [Diagrama](<Taller 2 Lógica de Programación/04_DIGRAMAS/02_NIVEL_MEDIO/09_Serie_de_Fibonacci.PNG>)
+10. [Validar contraseña](<Taller 2 Lógica de Programación/02_NIVEL_MEDIO/10_Validar_Contrasena.psc>) | [Diagrama](<Taller 2 Lógica de Programación/04_DIGRAMAS/02_NIVEL_MEDIO/10_Validar_Contraseña.PNG>)
 
-1. Cálculo de promedio.
-2. Área de un rectángulo.
-3. Positivo, negativo o cero.
-4. Calculadora básica.
-5. Conversión de temperatura.
+### Nivel Avanzado
 
-**Nivel Medio**
+11. [Mayor y menor en un vector](<Taller 2 Lógica de Programación/03_NIVEL_AVANZADO/11_Mayor_Menor_Vector.psc>) | [Diagrama](<Taller 2 Lógica de Programación/04_DIGRAMAS/03_NIVEL_AVANZADO/11_Mayor_Menor_Vector.svg>)
+12. [Suma de matriz](<Taller 2 Lógica de Programación/03_NIVEL_AVANZADO/12_Suma_Matriz.psc>) | [Diagrama](<Taller 2 Lógica de Programación/04_DIGRAMAS/03_NIVEL_AVANZADO/12_Suma_Matriz.svg>)
+13. [Números primos](<Taller 2 Lógica de Programación/03_NIVEL_AVANZADO/13_Numeros_Primos.psc>) | [Diagrama](<Taller 2 Lógica de Programación/04_DIGRAMAS/03_NIVEL_AVANZADO/13_Numeros_Primos.svg>)
+14. [Ordenamiento burbuja](<Taller 2 Lógica de Programación/03_NIVEL_AVANZADO/14_Ordenamiento_Burbuja.psc>) | [Diagrama](<Taller 2 Lógica de Programación/04_DIGRAMAS/03_NIVEL_AVANZADO/14_Ordenamiento_Burbuja.PNG>)
+15. [Sistema de inventario](<Taller 2 Lógica de Programación/03_NIVEL_AVANZADO/15_Sistema_Inventario.psc>) | [Diagrama](<Taller 2 Lógica de Programación/04_DIGRAMAS/03_NIVEL_AVANZADO/15_Sistema_Inventario.svg>)
 
-6. Suma de números pares.
-7. Factorial de un número.
-8. Contar vocales en una cadena.
-9. Serie de Fibonacci.
-10. Validar contraseña.
+## Taller 3 – Vectores y Matrices
 
-**Nivel Avanzado**
+### Nivel Básico
 
-11. Mayor y menor en un vector.
-12. Suma de una matriz.
-13. Números primos.
-14. Ordenamiento burbuja.
-15. Sistema de inventario.
+1. [Llenar y mostrar un vector](<Taller 3 Logìca de Programaciòn/01_NIVEL_BASICO/1_Llenar_y_mostrar_vector.psc>) | [Diagrama](<Taller 3 Logìca de Programaciòn/04_DIGRAMAS/01_NIVEL_BASICO/1_Llenar_y_mostrar_vector.svg>)
+2. [Suma de un vector](<Taller 3 Logìca de Programaciòn/01_NIVEL_BASICO/2_Suma_de_un_vector.psc>) | [Diagrama](<Taller 3 Logìca de Programaciòn/04_DIGRAMAS/01_NIVEL_BASICO/2_Suma_de_un_vector.svg>)
+3. [Contar pares e impares](<Taller 3 Logìca de Programaciòn/01_NIVEL_BASICO/3_Contar_pares_e_impares.psc>) | [Diagrama](<Taller 3 Logìca de Programaciòn/04_DIGRAMAS/01_NIVEL_BASICO/3_Contar_pares_e_impares.svg>)
+4. [Promedio de un vector](<Taller 3 Logìca de Programaciòn/01_NIVEL_BASICO/4_Promedio_de_un_vector.psc>) | [Diagrama](<Taller 3 Logìca de Programaciòn/04_DIGRAMAS/01_NIVEL_BASICO/4_Promedio_de_un_vector.svg>)
+5. [Mostrar vector inverso](<Taller 3 Logìca de Programaciòn/01_NIVEL_BASICO/5_Mostrar_vector_inverso.psc>) | [Diagrama](<Taller 3 Logìca de Programaciòn/04_DIGRAMAS/01_NIVEL_BASICO/5_Mostrar_vector_inverso.svg>)
 
-[Ver carpeta del Taller 2](Taller%202%20L%C3%B3gica%20de%20Programaci%C3%B3n/)
+### Nivel Medio
 
-### Taller 3 – Vectores y Matrices
+6. [Buscar el menor](<Taller 3 Logìca de Programaciòn/02_NIVEL_MEDIO/6_Buscar_el_menor.psc>) | [Diagrama](<Taller 3 Logìca de Programaciòn/04_DIGRAMAS/02_NIVEL_MEDIO/6_Buscar_el_menor.svg>)
+7. [Contar valor específico](<Taller 3 Logìca de Programaciòn/02_NIVEL_MEDIO/7_Contar_valor_especifico.psc>) | [Diagrama](<Taller 3 Logìca de Programaciòn/04_DIGRAMAS/02_NIVEL_MEDIO/7_Contar_valor_especifico.svg>)
+8. [Vector de factoriales](<Taller 3 Logìca de Programaciòn/02_NIVEL_MEDIO/8_Vector_de_factoriales.psc>) | [Diagrama](<Taller 3 Logìca de Programaciòn/04_DIGRAMAS/02_NIVEL_MEDIO/8_Vector_de_factoriales.svg>)
+9. [Invertir un vector](<Taller 3 Logìca de Programaciòn/02_NIVEL_MEDIO/9_Invertir_un_vector.psc>) | [Diagrama](<Taller 3 Logìca de Programaciòn/04_DIGRAMAS/02_NIVEL_MEDIO/9_Invertir_un_vector.svg>)
+10. [Suma de vectores](<Taller 3 Logìca de Programaciòn/02_NIVEL_MEDIO/10_Suma_de_vectores.psc>) | [Diagrama](<Taller 3 Logìca de Programaciòn/04_DIGRAMAS/02_NIVEL_MEDIO/10_Suma_de_vectores.svg>)
 
-Contiene 15 ejercicios prácticos enfocados en el manejo de vectores y matrices mediante PSeInt, con sus respectivos diagramas de flujo.
+### Nivel Avanzado
 
-**Nivel Básico**
-
-1. Llenar y mostrar un vector.
-2. Suma de un vector.
-3. Contar pares e impares.
-4. Promedio de un vector.
-5. Mostrar vector inverso.
-
-**Nivel Medio**
-
-6. Buscar el menor.
-7. Contar un valor específico.
-8. Vector de factoriales.
-9. Invertir un vector.
-10. Suma de vectores.
-
-**Nivel Avanzado**
-
-11. Llenar y mostrar una matriz.
-12. Suma de filas y columnas.
-13. Buscar valor en una matriz.
-14. Transponer una matriz.
-15. Contar primos en una matriz.
-
-[Ver carpeta del Taller 3](Taller%203%20Log%C3%A9cca%20de%20Programaci%C3%B3n/)
-
-## Herramientas utilizadas
-
-- PSeInt: desarrollo y ejecución de pseudocódigos.
-- Diagramas de flujo: representación gráfica de los algoritmos.
-- Git y GitHub: almacenamiento y organización del proyecto.
+11. [Llenar y mostrar matriz](<Taller 3 Logìca de Programaciòn/03_NIVEL_AVANZADO/11_Llenar_y_mostrar_matriz.psc>) | [Diagrama](<Taller 3 Logìca de Programaciòn/04_DIGRAMAS/03_NIVEL_AVANZADO/11_Llenar_y_mostrar_matriz.PNG>)
+12. [Suma de filas y columnas](<Taller 3 Logìca de Programaciòn/03_NIVEL_AVANZADO/12_Suma_filas_y_columnas.psc>) | [Diagrama](<Taller 3 Logìca de Programaciòn/04_DIGRAMAS/03_NIVEL_AVANZADO/12_Suma_filas_y_columnas.svg>)
+13. [Buscar valor en matriz](<Taller 3 Logìca de Programaciòn/03_NIVEL_AVANZADO/13_Buscar_valor_en_matriz.psc>) | [Diagrama](<Taller 3 Logìca de Programaciòn/04_DIGRAMAS/03_NIVEL_AVANZADO/13_Buscar_valor_en_matriz.svg>)
+14. [Transponer matriz](<Taller 3 Logìca de Programaciòn/03_NIVEL_AVANZADO/14_Transponer_matriz.psc>) | [Diagrama](<Taller 3 Logìca de Programaciòn/04_DIGRAMAS/03_NIVEL_AVANZADO/14_Transponer_matriz.svg>)
+15. [Contar primos en matriz](<Taller 3 Logìca de Programaciòn/03_NIVEL_AVANZADO/15_Contar_primos_en_matriz.psc>) | [Diagrama](<Taller 3 Logìca de Programaciòn/04_DIGRAMAS/03_NIVEL_AVANZADO/15_Contar_primos_en_matriz.svg>)
 
 ---
 
-**Área de formación:** Análisis y Desarrollo de Software (ADSO)  
-**Institución:** Servicio Nacional de Aprendizaje (SENA).
+**Institución:** Servicio Nacional de Aprendizaje – SENA  
+**Programa:** Análisis y Desarrollo de Software
+
 
