@@ -1,9 +1,9 @@
 
-# 📚 TALLERES DE LÓGICA DE PROGRAMACIÓN
+# TALLERES DE LÓGICA DE PROGRAMACIÓN
 
 **Servicio Nacional de Aprendizaje – SENA**
 
-## 👨‍🎓 Información del aprendiz
+## Información del aprendiz
 
 | Dato | Información |
 |---|---|
@@ -15,33 +15,35 @@
 
 ---
 
-## 📌 Descripción del proyecto
+## Descripción del proyecto
 
 Este repositorio contiene el desarrollo de los talleres de Lógica de Programación realizados durante el proceso de formación en el SENA.
 
 Se incluyen ejercicios prácticos, algoritmos desarrollados en PSeInt y sus respectivos diagramas de flujo, organizados por talleres y niveles de dificultad.
 
-## 📂 Contenido del repositorio
+## Contenido del repositorio
 
-1. [Taller 1 – Lógica de Programación](#-taller-1--lógica-de-programación)
-2. [Taller 2 – Lógica de Programación](#-taller-2--lógica-de-programación)
-3. [Taller 3 – Lógica de Programación](#-taller-3--lógica-de-programación)
+1. [Taller 1 – Lógica de Programación](#taller-1--lógica-de-programación)
+2. [Taller 2 – Lógica de Programación](#taller-2--lógica-de-programación)
+3. [Taller 3 – Lógica de Programación](#taller-3--lógica-de-programación)
 
 ---
 
-# 📘 TALLER 1 – LÓGICA DE PROGRAMACIÓN
+# TALLER 1 – LÓGICA DE PROGRAMACIÓN
 
 Este taller contiene las actividades iniciales para comprender los fundamentos de la lógica de programación.
 
-📄 **[Abrir documento del Taller 1](<Taller 1 Lógica de Programación/Taller 1 Lógica de Programación.pdf>)**
+**Documento del taller:**
+
+[Abrir Taller 1](<Taller 1 Lógica de Programación/Taller 1 Lógica de Programación.pdf>)
 
 ---
 
-# 📗 TALLER 2 – LÓGICA DE PROGRAMACIÓN
+# TALLER 2 – LÓGICA DE PROGRAMACIÓN
 
 Este taller contiene 15 ejercicios desarrollados en PSeInt, distribuidos en tres niveles de dificultad.
 
-## 🟢 Nivel básico
+## Nivel básico
 
 | N.º | Ejercicio | Algoritmo | Diagrama |
 |---|---|---|---|
@@ -51,7 +53,7 @@ Este taller contiene 15 ejercicios desarrollados en PSeInt, distribuidos en tres
 | 04 | Calculadora básica | [Abrir](<Taller 2 Lógica de Programación/01_NIVEL_BASICO/04_Calculadora_Basica.psc>) | [Ver diagrama](<Taller 2 Lógica de Programación/04_DIGRAMAS/01_NIVEL_BASICO/04_Calculadora_Basica.svg>) |
 | 05 | Conversión de temperatura | [Abrir](<Taller 2 Lógica de Programación/01_NIVEL_BASICO/05_Conversion_Temperatura.psc>) | [Ver diagrama](<Taller 2 Lógica de Programación/04_DIGRAMAS/01_NIVEL_BASICO/05_Conversion_Temperatura.svg>) |
 
-## 🟡 Nivel medio
+## Nivel medio
 
 | N.º | Ejercicio | Algoritmo | Diagrama |
 |---|---|---|---|
@@ -61,7 +63,7 @@ Este taller contiene 15 ejercicios desarrollados en PSeInt, distribuidos en tres
 | 09 | Serie de Fibonacci | [Abrir](<Taller 2 Lógica de Programación/02_NIVEL_MEDIO/09_Serie_Fibonacci.psc>) | [Ver diagrama](<Taller 2 Lógica de Programación/04_DIGRAMAS/02_NIVEL_MEDIO/09_Serie_de_Fibonacci.PNG>) |
 | 10 | Validar contraseña | [Abrir](<Taller 2 Lógica de Programación/02_NIVEL_MEDIO/10_Validar_Contrasena.psc>) | [Ver diagrama](<Taller 2 Lógica de Programación/04_DIGRAMAS/02_NIVEL_MEDIO/10_Validar_Contraseña.PNG>) |
 
-## 🔴 Nivel avanzado
+## Nivel avanzado
 
 | N.º | Ejercicio | Algoritmo | Diagrama |
 |---|---|---|---|
@@ -73,11 +75,11 @@ Este taller contiene 15 ejercicios desarrollados en PSeInt, distribuidos en tres
 
 ---
 
-# 📙 TALLER 3 – LÓGICA DE PROGRAMACIÓN
+# TALLER 3 – LÓGICA DE PROGRAMACIÓN
 
 Este taller contiene 15 ejercicios enfocados en el manejo de vectores y matrices, desarrollados en PSeInt y acompañados de sus diagramas de flujo.
 
-## 🟢 Nivel básico
+## Nivel básico
 
 | N.º | Ejercicio | Algoritmo | Diagrama |
 |---|---|---|---|
@@ -87,7 +89,7 @@ Este taller contiene 15 ejercicios enfocados en el manejo de vectores y matrices
 | 04 | Promedio de un vector | [Abrir](<Taller 3 Logìca de Programaciòn/01_NIVEL_BASICO/4_Promedio_de_un_vector.psc>) | [Ver diagrama](<Taller 3 Logìca de Programaciòn/04_DIGRAMAS/01_NIVEL_BASICO/4_Promedio_de_un_vector.svg>) |
 | 05 | Mostrar vector inverso | [Abrir](<Taller 3 Logìca de Programaciòn/01_NIVEL_BASICO/5_Mostrar_vector_inverso.psc>) | [Ver diagrama](<Taller 3 Logìca de Programaciòn/04_DIGRAMAS/01_NIVEL_BASICO/5_Mostrar_vector_inverso.svg>) |
 
-## 🟡 Nivel medio
+## Nivel medio
 
 | N.º | Ejercicio | Algoritmo | Diagrama |
 |---|---|---|---|
@@ -97,7 +99,7 @@ Este taller contiene 15 ejercicios enfocados en el manejo de vectores y matrices
 | 09 | Invertir un vector | [Abrir](<Taller 3 Logìca de Programaciòn/02_NIVEL_MEDIO/9_Invertir_un_vector.psc>) | [Ver diagrama](<Taller 3 Logìca de Programaciòn/04_DIGRAMAS/02_NIVEL_MEDIO/9_Invertir_un_vector.svg>) |
 | 10 | Suma de vectores | [Abrir](<Taller 3 Logìca de Programaciòn/02_NIVEL_MEDIO/10_Suma_de_vectores.psc>) | [Ver diagrama](<Taller 3 Logìca de Programaciòn/04_DIGRAMAS/02_NIVEL_MEDIO/10_Suma_de_vectores.svg>) |
 
-## 🔴 Nivel avanzado
+## Nivel avanzado
 
 | N.º | Ejercicio | Algoritmo | Diagrama |
 |---|---|---|---|
@@ -109,18 +111,20 @@ Este taller contiene 15 ejercicios enfocados en el manejo de vectores y matrices
 
 ---
 
-## 🛠️ Herramientas utilizadas
+## Herramientas utilizadas
 
 - **PSeInt:** desarrollo y ejecución de algoritmos.
 - **Diagramas de flujo:** representación gráfica de los procesos.
 - **GitHub:** almacenamiento y organización de los talleres.
 
-## 🎯 Objetivo del repositorio
+## Objetivo del repositorio
 
 Demostrar el aprendizaje de los fundamentos de la lógica de programación mediante la solución de ejercicios prácticos, aplicando estructuras secuenciales, condicionales, repetitivas, vectores y matrices.
 
 ---
 
-**Elaborado por:** Johan Enrique González Calderón  
-**Programa:** Tecnólogo en Análisis y Desarrollo de Software  
+**Elaborado por:** Johan Enrique González Calderón
+
+**Programa:** Tecnólogo en Análisis y Desarrollo de Software
+
 **SENA – 2026**
