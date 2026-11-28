@@ -1,6 +1,6 @@
 # Talleres de Lógica de Programación
 
-**Estudiante:** Johan Enrique Gonzalez Calderon
+**Estudiante:** Johan Enrique González Calderón
 
 **Documento:** 1021674721
 
@@ -10,7 +10,9 @@
 
 **Instructor:** Diego Hernando Casallas Vanega
 
-**Fecha de entrega:** 14 de noviembre de 2026
+**Fecha de entrega:** 28 de noviembre de 2026
+
+---
 
 ## Introducción
 
@@ -31,13 +33,41 @@ Las actividades permiten comprender cómo plantear soluciones a diferentes probl
 Este taller contiene 15 ejercicios prácticos distribuidos en tres niveles de dificultad:
 
 ### Nivel Básico
+
 Ejercicios orientados al manejo de operaciones matemáticas, cálculos, condiciones y conceptos iniciales de programación.
 
 ### Nivel Intermedio
+
 Actividades que permiten fortalecer el uso de ciclos, acumuladores, validaciones y estructuras de control.
 
 ### Nivel Avanzado
-Ejercicios enfocados en el manejo de vectores, matrices, números primos, métodos de ordenamiento y estructuras de programación más complejas.
+
+Ejercicios enfocados en el desarrollo de soluciones mediante estructuras de programación más complejas, fortaleciendo el razonamiento lógico y la resolución de problemas.
+
+## Taller 3 – Manejo de Vectores y Matrices
+
+Este taller está enfocado en el aprendizaje y aplicación de arreglos en programación, trabajando con vectores y matrices mediante ejercicios desarrollados en PSeInt.
+
+Las actividades están organizadas en tres niveles de dificultad:
+
+### Nivel Básico
+
+Ejercicios para crear, llenar, recorrer y mostrar vectores, realizar sumas, calcular promedios y contar elementos pares e impares.
+
+### Nivel Intermedio
+
+Ejercicios orientados a la búsqueda de valores, identificación de posiciones, cálculo de factoriales, inversión de vectores y operaciones entre arreglos.
+
+### Nivel Avanzado
+
+Actividades enfocadas en la creación y recorrido de matrices, sumas por filas y columnas, búsqueda de elementos, transposición de matrices e identificación de números primos.
+
+**Contenido del taller:**
+
+- Resumen sobre arreglos, vectores y matrices.
+- 15 ejercicios resueltos en PSeInt.
+- Pruebas de escritorio de cada ejercicio.
+- Reflexión final sobre el aprendizaje adquirido.
 
 ## Objetivo del repositorio
 
@@ -45,6 +75,6 @@ Reunir las actividades realizadas durante el proceso de aprendizaje, documentar 
 
 ---
 
-**Programa de formación:** Análisis y Desarrollo de Software (ADSO)  
-**Institución:** SENA  
+**Programa de formación:** Análisis y Desarrollo de Software (ADSO)
+**Institución:** SENA
 **Año:** 2026
