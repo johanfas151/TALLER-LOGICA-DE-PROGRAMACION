@@ -87,19 +87,56 @@ Este taller contiene 15 ejercicios enfocados en el manejo de vectores y matrices
 | 8 | Vector de factoriales | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/02_NIVEL_MEDIO/8_Vector_de_factoriales.psc) | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/04_DIGRAMAS/02_NIVEL_MEDIO/8_Vector_de_factoriales.PNG) |
 | 9 | Invertir un vector | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/02_NIVEL_MEDIO/9_Invertir_un_vector.psc) | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/04_DIGRAMAS/02_NIVEL_MEDIO/9_Invertir_un_vector.PNG) |
 | 10 | Suma de vectores | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/02_NIVEL_MEDIO/10_Suma_de_vectores.psc) | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/04_DIGRAMAS/02_NIVEL_MEDIO/10_Suma_de_vectores.PNG) |
+Nivel avanzado
 
-### Nivel avanzado
+N.º
 
-| N.º | Ejercicio | Algoritmo | Diagrama |
-|---|---|---|---|
-| 11 | Llenar y mostrar matriz | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/03_NIVEL_AVANZADO/11_Llenar_y_mostrar_matriz.psc) | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/04_DIGRAMAS/03_NIVEL_AVANZADO/11_Llenar_y_mostrar_matriz.PNG) |
-| 12 | Suma de filas y columnas | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/03_NIVEL_AVANZADO/12_Suma_filas_y_columnas.psc) | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/04_DIGRAMAS/03_NIVEL_AVANZADO/12_Suma_filas_y_columnas.PNG) |
-| 13 | Buscar valor en matriz | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/03_NIVEL_AVANZADO/13_Buscar_valor_en_matriz.psc) | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/04_DIGRAMAS/03_NIVEL_AVANZADO/13_Buscar_valor_en_matriz.PNG) |
-| 14 | Transponer matriz | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/03_NIVEL_AVANZADO/14_Transponer_matriz.psc) | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/04_DIGRAMAS/03_NIVEL_AVANZADO/14_Transponer_matriz.PNG) |
-| 15 | Contar primos en matriz | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/03_NIVEL_AVANZADO/15_Contar_primos_en_matriz.psc)(https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/04_DIGRAMAS/03_NIVEL_AVANZADO/15_Contar_primos_en_matriz.PNG) |
+Ejercicio
 
----
+Algoritmo
 
-## Conclusión
+PNG
+
+11
+
+Llenar y mostrar matriz
+
+PSC
+
+PNG
+
+12
+
+Suma de filas y columnas
+
+PSC
+
+PNG
+
+13
+
+Buscar valor en matriz
+
+PSC
+
+PNG
+
+14
+
+Transponer matriz
+
+PSC
+
+PNG
+
+15
+
+Contar primos en matriz
+
+PSC
+
+PNG
+
+Conclusión
 
 El desarrollo de estos talleres permitió fortalecer los conocimientos sobre lógica de programación, estructuras secuenciales, condicionales, ciclos, vectores y matrices, aplicando estos conceptos mediante algoritmos y diagramas de flujo.
