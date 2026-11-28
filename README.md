@@ -90,5 +90,3 @@ Documento correspondiente al primer taller de formación.
 
 **Programa de formación:** Análisis y Desarrollo de Software (ADSO)  
 **Institución:** Servicio Nacional de Aprendizaje (SENA).
-
-
