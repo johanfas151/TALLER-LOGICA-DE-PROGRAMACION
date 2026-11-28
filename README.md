@@ -106,6 +106,32 @@ Este taller contiene 15 ejercicios enfocados en el manejo de vectores y matrices
 
 ---
 
+---
+
+## Taller 4
+
+Este taller está enfocado en el reconocimiento y manejo de los tipos de datos en lógica de programación. Se desarrollan 10 ejercicios donde se aplican variables de tipo Entero, Real, Carácter, Lógico y Cadena, junto con sus respectivas justificaciones, pseudocódigos y pruebas de escritorio.
+
+### Temas trabajados
+
+- Identificación y clasificación de tipos de datos.
+- Declaración y uso de variables.
+- Aritmética entera y real.
+- Manejo de caracteres y código ASCII.
+- Operaciones lógicas y comparaciones.
+- Concatenación de cadenas.
+- Desarrollo de algoritmos en PSeInt.
+- Pruebas de escritorio.
+
+### Entregable
+
+| Documento | Archivo |
+|---|---|
+| Taller 4 - Tipos de Datos en Lógica de Programación | [abrir](./Taller%204%20Tipos%20de%20Datos/Taller_4_Tipos_de_Datos.docx) |
+
+---
+
+
 ## Conclusión
 
 El desarrollo de estos talleres permitió fortalecer los conocimientos sobre lógica de programación, estructuras secuenciales, condicionales, ciclos, vectores y matrices, aplicando estos conceptos mediante algoritmos y diagramas de flujo.
