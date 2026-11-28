@@ -126,7 +126,7 @@ Este taller está enfocado en el reconocimiento y manejo de los tipos de datos e
 
 | Documento | Archivo |
 |---|---|
-| Taller 4 - Tipos de Datos en Lógica de Programación | [abrir](./Taller%204%20Tipos%20de%20Datos%20en%20L%C3%B3gica%20de%20Programaci%C3%B3n/Taller_4_Tipos_de_Datos.docx) |
+| Taller 4 - Tipos de Datos en Lógica de Programación | [abrir](./Taller%204%20Tipos%20de%20Datos%20en%20L%C3%B3gica%20de%20Programaci%C3%B3n/Taller_4_Tipos_de_Datos.PDF) |
 
 ---
 
@@ -148,7 +148,7 @@ Este taller está enfocado en la metodología de pruebas de escritorio en lógic
 
 | Documento | Archivo |
 |---|---|
-| Taller 5 - Pruebas de Escritorio | [abrir](./Taller%205%20pruebas%20de%20escritorio/Taller_5_Pruebas_de_Escritorio.docx) |
+| Taller 5 - Pruebas de Escritorio | [abrir](./Taller%205%20pruebas%20de%20escritorio/Taller_5_Pruebas_de_Escritorio.PDF) |
 
 ---
 
