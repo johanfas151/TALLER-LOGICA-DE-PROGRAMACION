@@ -97,7 +97,7 @@ Este taller contiene 15 ejercicios enfocados en el manejo de vectores y matrices
 | 13 | Buscar valor en matriz | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/03_NIVEL_AVANZADO/13_Buscar_valor_en_matriz.psc) | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/04_DIGRAMAS/03_NIVEL_AVANZADO/13_Buscar_valor_en_matriz.PNG) |
 | 14 | Transponer matriz | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/03_NIVEL_AVANZADO/14_Transponer_matriz.psc) | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/04_DIGRAMAS/03_NIVEL_AVANZADO/14_Transponer_matriz.PNG) |
 | 15 | Contar primos en matriz | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/03_NIVEL_AVANZADO/15_Contar_primos_en_matriz.psc) | [abrir](https://github.com/johanfas151/TALLER-LOGICA-DE-PROGRAMACION/blob/main/Taller%203%20Log%C3%ACca%20de%20Programaci%C3%B2n/04_DIGRAMAS/03_NIVEL_AVANZADO/15_Contar_primos_en_matriz.PNG) |
-| 16 | Entregable | [abrir](./Taller%203%20Logìca%20de%20Programaciòn/Taller_Arreglos_Vectores_y_Matrices.pdf)
+| 16 | Entregable | [abrir](./Taller%203%20Manejo%20de%20Arrays%20en%20Lógica%20de%20Programación/Taller_Arreglos_Vectores_y_Matrices.pdf)
 
 ---
 
